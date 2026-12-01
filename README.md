@@ -28,10 +28,6 @@
   Automated industrial sorting station simulation integrating **Siemens TIA Portal** PLC logic with **Factory I/O** 3D virtual plant environments.
 * **[Custom BCD-to-7-Segment Decoder (IC 4511 Equivalent)](https://github.com/SyafiqAdam-03/Custom-BCD-to-7-Segment-Decoder-IC-CD4511-)**  
   Digital logic circuit designed from scratch using basic logic gates in **Logisim v2.7.1**.
-* **Smart Factory IoT Edge Server**  
-  Configured an **IRIV PiControl CM4** edge gateway integrating **Node-RED**, Express API, MongoDB, and Supabase for real-time industrial telemetry.
-* **RS485 Master-Slave Temperature Control System**  
-  Multi-node fan automation network built using **Raspberry Pi 4** and **ESP32** over RS485 serial communication with a custom graphical interface.
 
 ---
 
