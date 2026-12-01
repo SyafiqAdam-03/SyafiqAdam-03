@@ -1,4 +1,4 @@
-# Hi there, I'm Muhamad Syafiq Adam 👋
+# Hi there, I'm Muhamad Syafiq Adam 
 
 🎓 **Bachelor of Technology in Industrial Electronic Automation (Hons)** @ Universiti Tun Hussein Onn Malaysia (UTHM)  
 ⚙️ **Focus:** Industrial Automation, PLC Programming, Embedded Systems, & Smart Manufacturing (IIoT)  
