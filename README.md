@@ -42,5 +42,5 @@
 ### 📫 Connect With Me
 
 * **Email:** syafiq.adam1321@gmail.com
-* **LinkedIn:** [linkedin.com/in/syafiqadam](https://www.linkedin.com) *(update with your exact handle)*
+* **LinkedIn:** [linkedin.com/in/syafiqadam](https://www.linkedin.com)
 * **GitHub:** [@SyafiqAdam-03](https://github.com/SyafiqAdam-03)
