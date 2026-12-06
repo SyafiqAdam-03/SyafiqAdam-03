@@ -29,12 +29,12 @@ PiControl CM4** at the edge.
 
 | Repository | What it does | Built with |
 | :--- | :--- | :--- |
-| **[SmartFactory-NodeRed](https://github.com/SyafiqAdam-03/SmartFactory-NodeRed)** | Simulates the factory floor — deliveries, production output and inventory levels pushed on demand | `Node-RED` |
+| **[SmartFactory-NodeRed](https://github.com/SyafiqAdam-03/SmartFactory-NodeRed)** | Simulates the factory floor - deliveries, production output and inventory levels pushed on demand | `Node-RED` |
 | **[SmartFactory-Local](https://github.com/SyafiqAdam-03/SmartFactory-Local)** | The **source of truth** — REST API, JWT auth, role-based quality gate and append-only audit trail | `Express` `MongoDB` `JWT` |
 | **[SmartFactory-Cloud](https://github.com/SyafiqAdam-03/SmartFactory-Cloud)** | Read-only cloud mirror for reporting, plus the schema and rebuild runbook | `Supabase` `PostgreSQL` |
 
 > **The interesting part:** the quality decision is made **server-side, never by
-> the client** — HDDs are quarantined on any bad sector, SSDs on thermal
+> the client** HDDs are quarantined on any bad sector, SSDs on thermal
 > throttling. The audit log is append-only at the database layer, so sign-offs
 > cannot be rewritten. If the cloud is unreachable, the write still succeeds and
 > syncs later instead of failing.
