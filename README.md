@@ -30,10 +30,6 @@
   Express + MongoDB REST API running on the IRIV PiControl — the source of truth for deliveries, quality inspection and audit logging.
 * **[SmartFactory-Cloud](https://github.com/SyafiqAdam-03/SmartFactory-Cloud)**  
   Supabase (PostgreSQL) mirror of the factory data, with schema, indexes and a rebuild runbook.
-* **[smart-factory-app](https://github.com/SyafiqAdam-03/smart-factory-app)**  
-  Flutter mobile app for operator and inspector workflows — QC entry, defect photos and batch lookup.
-* **[smart-factory-web-based-app](https://github.com/SyafiqAdam-03/smart-factory-web-based-app)**  
-  React management dashboard for live production, yield and vendor quality.
 * **[FactoryIO-Sorting-Projects](https://github.com/SyafiqAdam-03/FactoryIO-Sorting-Projects)**  
   Automated industrial sorting station simulation integrating **Siemens TIA Portal** PLC logic with **Factory I/O** 3D virtual plant environments.
 * **[Custom BCD-to-7-Segment Decoder (IC 4511 Equivalent)](https://github.com/SyafiqAdam-03/Custom-BCD-to-7-Segment-Decoder-IC-CD4511-)**  
