@@ -23,9 +23,9 @@ A working IIoT pipeline that takes storage drives from delivery, through
 automated quality inspection, to cloud reporting. It runs on an **IRIV
 PiControl CM4** at the edge.
 
-<p align="center">
-  <code>Node-RED</code> &nbsp;→&nbsp; <code>Express API :4000</code> &nbsp;→&nbsp; <code>MongoDB</code> &nbsp;→&nbsp; <code>Supabase</code>
-</p>
+![System architecture](docs/workflow.svg)
+
+<sub>Full workflow, quality gate and role matrix: [docs/WORKFLOW.md](https://github.com/SyafiqAdam-03/SmartFactory-Local/blob/main/docs/WORKFLOW.md)</sub>
 
 | Repository | What it does | Built with |
 | :--- | :--- | :--- |
