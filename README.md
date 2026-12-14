@@ -45,11 +45,11 @@ PiControl CM4** at the edge.
 
 | Repository | What it does | Built with |
 | :--- | :--- | :--- |
-| **[FactoryIO-Distribution-Belt](https://github.com/SyafiqAdam-03/FactoryIO-Distribution-Belt)** | Distribution belt plant with three loading stations, batch counting, a 10 s timeout fault and a View of Things web interface (v1.0.0) | `TIA Portal` `Factory I/O` `S7-PLCSIM` |
+| **[FactoryIO-Distribution-VoT-Project](https://github.com/SyafiqAdam-03/FactoryIO-Distribution-VoT-Project)** | Distribution belt plant with three loading stations, batch counting, a 10 s timeout fault and a View of Things web interface (v1.1.0) | `TIA Portal` `Factory I/O` `S7-PLCSIM` |
 | **[FactoryIO-Sorting-Projects](https://github.com/SyafiqAdam-03/FactoryIO-Sorting-Projects)** | Automated industrial sorting station integrating Siemens PLC logic with 3D virtual plant environments | `TIA Portal` `Factory I/O` |
 | **[Custom BCD-to-7-Segment Decoder (IC 4511 Equivalent)](https://github.com/SyafiqAdam-03/Custom-BCD-to-7-Segment-Decoder-IC-CD4511-)** | BCD-to-7-segment decoder designed from scratch using basic logic gates, no dedicated IC | `Logisim` |
 
-> **Latest release:** [FactoryIO-Distribution-Belt v1.0.0](https://github.com/SyafiqAdam-03/FactoryIO-Distribution-Belt/releases/tag/v1.0.0) — a demonstration video and project poster are planned for v1.1.
+> **Latest release:** [FactoryIO-Distribution-VoT-Project v1.1.0](https://github.com/SyafiqAdam-03/FactoryIO-Distribution-VoT-Project/releases/tag/v1.1.0)
 
 ---
 
